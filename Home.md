@@ -1,6 +1,6 @@
 # Information  
 
-This tool only works on the latest released version of GRP.  Any other version will result in Yeti.big corruption and possibly crashes, data loss, hernias, depression, etc.  Msg me on Discord (Electrospeed#7813) or Steam (Electrospeed) or something for questions or bug reporting.
+This tool only works on the latest released version of GRP.  Any other version will result in Yeti.big corruption and possibly crashes, data loss, hemmerrhoids, depression, etc.  Msg me on Discord (Electrospeed#7813) or Steam (Electrospeed) or something for questions or bug reporting.
 
 # Tool components
 
